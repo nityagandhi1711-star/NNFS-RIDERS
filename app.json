@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "NNFS RIDERS",
+    "slug": "nnfs-riders",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": { "backgroundColor": "#09070D" },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.nnfsriders.team" },
+    "android": { "package": "com.nnfsriders.team", "adaptiveIcon": { "backgroundColor": "#09070D" } }
+  }
+}
